@@ -1,0 +1,21 @@
+{
+  "name": "rate-limited-queue",
+  "version": "1.0.0",
+  "description": "A rate-limited, lease-based job queue built directly on Redis (no queue libraries).",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "loadtest": "tsx scripts/loadtest.ts",
+    "worker": "tsx scripts/run-worker.ts"
+  },
+  "dependencies": {
+    "ioredis": "^5.4.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "tsx": "^4.16.2",
+    "vitest": "^2.0.5",
+    "@types/node": "^20.14.10"
+  }
+}
